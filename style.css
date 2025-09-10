@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fdd6e5;
+    color: #fff;
+    margin: 0;
+}
+.calculator-container {
+    background-color: #db8a91;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+input, select {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: none;
+    border-radius: 0.75rem;
+    background-color: #f4f4f4;
+    color: #2b0042;
+    font-size: 1.2rem;
+    box-sizing: border-box;
+    outline: none;
+}
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%232b0042" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 3rem;
+}
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+button {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 0.75rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+.btn-hitung {
+    background-color: #608059;
+    color: white;
+}
+.btn-reset {
+    background-color: #a24640;
+    color: white;
+}
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+.result {
+    margin-top: 2rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    background-color: #f4f4f4;
+    color: #2b0042;
+    padding: 1rem;
+    border-radius: 0.75rem;
+}

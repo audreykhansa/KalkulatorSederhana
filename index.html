@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>Kalkulator Sederhana</h1>
+
+        <form id="calculatorForm" method="POST" action="kalkulator.php">
+            <input type="number" name="angka1" placeholder="Masukkan angka pertama" required>
+            <select name="operator">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">x</option>
+                <option value="/">÷</option>
+            </select>
+            <input type="number" name="angka2" placeholder="Masukkan angka kedua" required>
+            
+            <div class="button-group">
+                <button type="submit" name="hitung" class="btn-hitung">Hitung</button>
+                <button type="button" class="btn-reset">Reset</button>
+            </div>
+        </form>
+        
+        <div id="result"></div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
